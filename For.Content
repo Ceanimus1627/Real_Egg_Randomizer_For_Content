@@ -1,5 +1,4 @@
-
-Egg Detector GUI (Premium Version with Emojis)
+-- Egg Detector GUI (Premium Version with Emojis)
 local Players = game:GetService("Players")
 local Workspace = game:GetService("Workspace")
 local TweenService = game:GetService("TweenService")
